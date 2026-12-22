@@ -237,15 +237,37 @@ nav.side::after{color:var(--wine)!important}
 .tc-wa{width:38px;height:38px;flex:0 0 38px;border-radius:50%;border:0;color:#fff;display:grid;place-items:center;cursor:pointer}.tc-wa .ico{width:18px;height:18px}
 @media(min-width:1000px){.qa{flex-wrap:wrap;gap:10px}.qa-b{flex:0 0 96px}}
 @media(max-width:999px){#heroSales{margin-left:-6px;margin-right:-6px}.fab{display:none!important}}
+
+/* ===== Login novo ===== */
+.auth-screen{background:#FBF5EC!important;padding:0!important;align-items:stretch!important}
+.auth-card{max-width:none!important;width:100%;min-height:100%;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:0!important;display:flex;flex-direction:column;backdrop-filter:none!important}
+.auth-brand{background:var(--pearl);padding:min(16vh,120px) 24px 80px;margin:0!important;border-radius:0 0 40px 40px;position:relative;overflow:hidden;flex:0 0 auto}
+.auth-brand::before{content:"";position:absolute;right:-70px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--moon);opacity:.55}
+.auth-brand::after{content:"";position:absolute;left:-50px;bottom:-70px;width:160px;height:160px;border-radius:50%;background:var(--moon);opacity:.35}
+.auth-moon{width:92px;height:92px;margin:0 auto 18px;border-radius:50%;background:var(--moon);box-shadow:0 0 0 6px #ffffffb3,0 0 0 7px #efdcd9,0 18px 40px -10px #b9a6e099;position:relative;z-index:1}
+.auth-brand h1{font:700 32px/1.1 Montserrat,sans-serif!important;color:var(--wine)!important;position:relative;z-index:1}
+.auth-brand .small{letter-spacing:4px;font-size:10px;color:var(--pink);font-weight:600;margin-top:8px;position:relative;z-index:1}
+.auth-body{width:calc(100% - 32px);max-width:420px;margin:-36px auto 0;background:#fff;border:1px solid #efdcd9;border-radius:28px;padding:28px 24px 24px;box-shadow:0 24px 50px -30px #4b1e2c66;position:relative;z-index:2}
+.auth-card h2{font:700 22px Montserrat,sans-serif!important;color:var(--wine);margin:0 0 6px}
+.auth-card .sub{font-size:13px}
+.auth-card .field label{font-size:12px;color:var(--muted);font-weight:600}
+.pw-wrap{position:relative;display:flex;align-items:center}
+.pw-wrap input{padding:15px 50px 15px 46px!important;border:1.5px solid #efdcd9!important;border-radius:16px!important;font-size:15px!important;background:#FFFCF8!important}
+.pw-wrap input:focus{outline:none;border-color:var(--pink)!important;box-shadow:0 0 0 4px #c9657f1f}
+.pw-lock{position:absolute;left:15px;color:var(--pink);width:19px;height:19px;pointer-events:none}
+.pw-eye{position:absolute;right:8px;width:38px;height:38px;border-radius:12px;border:0;background:transparent;color:var(--muted);display:grid;place-items:center}.pw-eye.on{color:var(--olive);background:#EDF0E3}
+.auth-actions .btn.primary{padding:15px!important;font-size:15px;font-weight:600;background:var(--pearlBtn)!important;box-shadow:0 14px 26px -14px #c9657fcc!important}
+.auth-note{margin-top:18px!important;color:var(--muted)!important}
+@media(min-width:700px){.auth-brand{padding:80px 24px 90px}.auth-body{margin-top:-48px}}
 </style>
 
 </head><body>
 <div class="auth-screen" id="authScreen"><div class="auth-card">
- <div class="auth-brand"><div class="gem">✧</div><h1>Pedra da Lua</h1><div class="small">GESTÃO DE VENDAS & JOIAS</div></div>
- <h2>Acesso ao sistema</h2><div class="sub">Digite a senha compartilhada para acessar a Pedra da Lua.</div>
- <form id="authForm"><div class="field"><label for="authPassword">Senha de acesso</label><input id="authPassword" type="password" autocomplete="current-password" required placeholder="Digite a senha"></div>
+ <div class="auth-brand"><div class="auth-moon"></div><h1>Pedra da Lua</h1><div class="small">GESTÃO DE VENDAS & JOIAS</div></div>
+ <div class="auth-body"><h2>Bem-vinda de volta ♡</h2><div class="sub">Digite a senha para entrar no sistema.</div>
+ <form id="authForm"><div class="field"><label for="authPassword">Senha de acesso</label><div class="pw-wrap"><svg class="ico pw-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><input id="authPassword" type="password" autocomplete="current-password" required placeholder="Digite a senha"><button type="button" class="pw-eye" aria-label="Mostrar senha" onclick="let i=$('#authPassword'),v=i.type==='password';i.type=v?'text':'password';this.classList.toggle('on',v);this.setAttribute('aria-label',v?'Esconder senha':'Mostrar senha')"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div>
  <div class="auth-actions"><button class="btn primary" id="loginBtn" type="submit">Entrar</button></div></form>
- <div class="auth-error" id="authError"></div><div class="auth-note">Acesso compartilhado · Pedra da Lua</div>
+ <div class="auth-error" id="authError"></div><div class="auth-note">🔒 Seus dados ficam guardados com segurança</div></div>
 </div></div>
 <div class="app">
 <header class="top"><div class="brand"><div class="gem">✧</div><div><h1>Pedra da Lua</h1><small>GESTÃO DE VENDAS & JOIAS</small></div></div><div class="top-user"><input class="month" type="month" id="monthFilter" aria-label="Mês de referência"><button class="logout-btn" type="button" onclick="exportBackup()" title="Baixar cópia de todos os dados">⤓ Backup</button><button class="logout-btn" id="logoutBtn" type="button">Sair</button></div></header>
