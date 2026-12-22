@@ -149,6 +149,27 @@ details.card>summary{color:var(--wine)}
 .auth-brand h1{font:500 34px/1.1 'Cormorant Garamond',Georgia,serif!important;color:var(--wine)!important}
 .auth-brand .gem{margin:0 auto 12px}
 footer{color:#b8a5ab;letter-spacing:1px}
+
+/* --- rosa + perolado --- */
+:root{--pink:#C4628A;--rose:#F8E3EC;--rose2:#FDF3F7;--line:#EFD9E3;--wine:#6E2A48;--pearl:linear-gradient(135deg,#fff6fa 0%,#fbe4ef 22%,#eee6fb 45%,#e2ecfb 62%,#fbe6f1 82%,#fff8fb 100%);--pearlBtn:linear-gradient(135deg,#d77ba1 0%,#c4628a 40%,#b57ab8 75%,#cf7aa3 100%)}
+body{background:#FCF6F8 fixed;background-image:radial-gradient(ellipse 60% 40% at 0% 0%,#f9dfea 0,transparent 70%),radial-gradient(ellipse 50% 40% at 100% 0%,#e6e9fb 0,transparent 70%),radial-gradient(ellipse 60% 50% at 100% 100%,#f8e2ee 0,transparent 70%),radial-gradient(ellipse 50% 40% at 0% 100%,#e7eefb 0,transparent 70%);background-attachment:fixed}
+.card,.customer,.sale-card,.rc-card,.menu-tile{border-color:#f1dbe5!important;box-shadow:0 1px 0 #fff inset,0 10px 30px -18px #c4628a55}
+.btn.primary{background:var(--pearlBtn);color:#fff;border:0;box-shadow:0 1px 0 #ffffff80 inset,0 8px 20px -8px #c4628aaa}
+.btn.primary:hover{filter:brightness(1.05)}
+nav button.active{color:var(--pink);border-bottom-color:var(--pink)}
+.heading h2,.brand h1,.auth-brand h1{color:var(--wine)!important}
+#heroSales{background:var(--pearl)!important;border:1px solid #f1dbe5!important;box-shadow:0 1px 0 #fff inset,0 20px 40px -24px #c4628a66}
+#heroSales::after{opacity:.7;width:260px;height:260px;right:-60px;top:-80px}
+#heroSales strong.pink{color:var(--wine)!important}
+#heroSales [style*="border:1px solid #f0d9e4"]{background:#ffffffb3!important;border-color:#f3dde7!important;backdrop-filter:blur(4px)}
+.metric strong{color:var(--wine)}
+.menu-icon{background:var(--pearl)!important;color:var(--pink)!important;border-color:#f1dbe5}
+.menu-tile:nth-child(3n+2) .menu-icon{background:var(--pearl)!important;color:var(--pink)!important}
+.avatar{background:var(--moon)!important}
+.pill{background:#fff}
+.auth-screen{background:var(--pearl)}
+.auth-card{background:#ffffffd9!important;backdrop-filter:blur(8px)}
+.gem{box-shadow:0 0 0 1px #fff inset,0 6px 20px #c9a5e066,0 0 0 4px #fff,0 0 0 5px #f1dbe5}
 @media(max-width:640px){nav{overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav button{white-space:nowrap}.heading h2{font-size:30px}#heroSales strong.pink{font-size:42px!important}}
 </style>
 
