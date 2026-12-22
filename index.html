@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pedra da Lua · Gestão de Joias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--pink:#c76d98;--rose:#f7e7ef;--rose2:#fff5f9;--ink:#503647;--muted:#8d7883;--line:#f0e4ea;--green:#25845d;--greenbg:#e8f5ed;--amber:#a66a1e;--amberbg:#fff3df;--red:#b34f66;--redbg:#fdecef;--blue:#527b9c;--bluebg:#eaf2f8;--purple:#8060a0;--purplebg:#f1ebf8}
 *{box-sizing:border-box}body{margin:0;background:#fffafd;color:var(--ink);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.app{max-width:1200px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.gem{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,#f8e6ef,#fff);display:grid;place-items:center;color:var(--pink);font-size:25px;border:1px solid #f0dce6}.brand h1{font:600 26px Georgia,serif;margin:0;color:#9d5276}.brand small{letter-spacing:2px;color:var(--muted);font-size:9px}.month{border:1px solid var(--line);background:white;padding:11px 13px;border-radius:12px;color:var(--ink);font:inherit}
@@ -95,7 +96,55 @@ nav button.active,.btn.primary{background:#B91C68;color:#fff}
 .rc-line{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;padding:9px 0;border-top:1px dashed #f0d9e4}.rc-line input{width:22px;height:22px;accent-color:#2e9e6b}.rc-line .val{font-weight:700;white-space:nowrap;text-align:right}.rc-line.paid .what{opacity:.65}.rc-line.paid .val{color:#2e9e6b}
 .rc-actions{display:flex;gap:8px;flex-wrap:wrap}.rc-actions .btn{flex:1;justify-content:center}
 @media(max-width:640px){.rc-sum{grid-template-columns:1fr 1fr}.rc-grid{grid-template-columns:1fr}}
-</style></head><body>
+/* ===== Tema Pedra da Lua: retrô rosa, verde-oliva e pedra da lua ===== */
+:root{--pink:#C8326B;--rose:#FBD9E5;--rose2:#FFF0F5;--ink:#4A1426;--muted:#8A6470;--line:#F1CDD9;--green:#4F7A32;--greenbg:#E6F0DA;--amber:#B5651D;--amberbg:#FFF0D9;--red:#C8102E;--redbg:#FDE3E7;--olive:#5B7F3A;--sage:#9AAA7A;--cream:#FFF6E6;--burgundy:#5E1428;--blush:#F6B6CC;--moon:radial-gradient(circle at 30% 25%,#fff 0 18%,#dfeaff 34%,#b9c8ff 48%,#e9dcff 62%,#cfe6ff 78%,#f6f1ff 100%)}
+body{background-color:#FFF6EC;background-image:linear-gradient(#9AAA7A22 1.5px,transparent 1.5px),linear-gradient(90deg,#9AAA7A22 1.5px,transparent 1.5px);background-size:34px 34px;font-family:Nunito,Inter,system-ui,sans-serif;color:var(--ink)}
+body::before{content:"";display:block;height:14px;background:repeating-linear-gradient(90deg,#F48FB9 0 22px,#C8102E 22px 44px);-webkit-mask:radial-gradient(10px at 50% 100%,#0000 98%,#000) 50% / 22px 100%;mask:radial-gradient(10px at 50% 100%,#0000 98%,#000) 50% / 22px 100%}
+.top{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:12px 16px;box-shadow:5px 5px 0 var(--blush)}
+.gem{width:54px;height:54px;border-radius:50%;background:var(--moon);border:2px solid #fff;box-shadow:0 0 0 2px var(--ink),0 0 18px #b9c8ffaa;color:#fff;font-size:0;position:relative}
+.gem::after{content:"";position:absolute;inset:9px 14px 20px 12px;border-radius:50%;background:#ffffffcc;filter:blur(3px)}
+.brand h1{font:400 38px/1 'Sacramento','Dancing Script',cursive;color:var(--pink);letter-spacing:.5px}
+.brand small{color:var(--olive);font-weight:800;letter-spacing:3px}
+.month,.logout-btn{border:2px solid var(--ink)!important;border-radius:999px!important;background:#fff;font-weight:700;color:var(--ink)}
+nav{background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:6px;box-shadow:4px 4px 0 var(--sage)}
+nav button{border-radius:999px;color:var(--ink);font-weight:800}
+nav button:hover{background:var(--rose)}
+nav button.active{background:var(--olive);color:var(--cream);box-shadow:inset 0 0 0 2px var(--ink)}
+.heading h2{font:400 46px/1.05 'Sacramento','Dancing Script',cursive;color:var(--pink)}
+.card,.customer,.sale-card,.rc-card,.menu-tile{border:2px solid var(--ink)!important;border-radius:20px;box-shadow:5px 5px 0 var(--blush);background:#fff}
+.card h3,.section h3{font-family:'Fraunces',Georgia,serif;font-weight:700;color:var(--burgundy);font-size:17px}
+.metric{position:relative;overflow:hidden}
+.grid>.card:nth-child(4n+1){box-shadow:5px 5px 0 var(--blush)}.grid>.card:nth-child(4n+2){box-shadow:5px 5px 0 var(--sage)}.grid>.card:nth-child(4n+3){box-shadow:5px 5px 0 #F48FB9}.grid>.card:nth-child(4n+4){box-shadow:5px 5px 0 #C9D6A8}
+.metric strong{font-family:'Fraunces',Georgia,serif;color:var(--burgundy)}
+.btn{border-radius:999px!important;font-weight:800}
+.btn.primary{background:var(--pink);color:#fff;border:2px solid var(--ink)!important;box-shadow:3px 3px 0 var(--ink)}
+.btn.primary:hover{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--ink)}
+.btn.back{background:var(--cream);color:var(--ink);border:2px solid var(--ink)!important}
+.btn.wa{background:var(--olive)!important;color:var(--cream)!important;border:2px solid var(--ink)!important;box-shadow:3px 3px 0 var(--ink)}
+.pill{border:1.5px solid currentColor;background:#fff}.pill.ok{background:var(--greenbg);color:var(--green)}.pill.wait{background:var(--amberbg);color:var(--amber)}.pill.late{background:var(--redbg);color:var(--red)}
+.green{color:var(--green)!important}.pink{color:var(--pink)!important}.amber{color:var(--amber)!important}
+.menu-tile{background:#fff}.menu-tile:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--sage)}
+.menu-icon{background:var(--rose)!important;color:var(--pink)!important;border:2px solid var(--ink);border-radius:50%!important}
+.menu-tile:nth-child(3n+2) .menu-icon{background:var(--greenbg)!important;color:var(--olive)!important}.menu-tile:nth-child(3n+3) .menu-icon{background:var(--cream)!important;color:var(--red)!important}
+.avatar{background:var(--moon)!important;color:var(--burgundy)!important;box-shadow:0 0 0 2px var(--ink)!important;border:2px solid #fff!important}
+#heroSales{border:3px solid var(--ink)!important;background:#fff!important;box-shadow:6px 6px 0 var(--olive)!important;position:relative;overflow:hidden}
+#heroSales::before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:var(--moon);opacity:.55;filter:blur(1px)}
+#heroSales>*{position:relative}
+#heroSales strong.pink{font-family:'Fraunces',Georgia,serif}
+.summary-card{background:var(--cream)!important}
+.field input,.field select,.minimum-input,input[type=month],textarea{border:2px solid #E7B9C9!important;border-radius:14px!important}
+.field input:focus,.field select:focus{outline:none;border-color:var(--pink)!important;box-shadow:0 0 0 3px var(--rose)}
+.rc-card.late{box-shadow:5px 5px 0 #F3C98B}.rc-card.done{box-shadow:5px 5px 0 var(--sage);background:#F7FBF1}
+.rec-table th{background:var(--cream);color:var(--burgundy)}
+details.card>summary{color:var(--pink)}
+.auth-screen{background-color:#F6D3DC;background-image:conic-gradient(var(--sage) 25%,transparent 0 50%,var(--sage) 0 75%,transparent 0);background-size:80px 80px}
+.auth-card{border:3px solid var(--ink)!important;box-shadow:8px 8px 0 var(--olive)!important;background:#FFF6EC!important}
+footer{color:var(--olive);font-weight:700}
+.auth-brand h1,.auth-brand h2{font:400 46px/1.1 'Sacramento','Dancing Script',cursive!important;color:var(--pink)!important}
+footer::before{content:"✿ ";color:#F48FB9}
+@media(max-width:640px){nav{border-radius:22px}.brand h1{font-size:32px}.heading h2{font-size:38px}}
+</style>
+</head><body>
 <div class="auth-screen" id="authScreen"><div class="auth-card">
  <div class="auth-brand"><div class="gem">✧</div><h1>Pedra da Lua</h1><div class="small">GESTÃO DE VENDAS & JOIAS</div></div>
  <h2>Acesso ao sistema</h2><div class="sub">Digite a senha compartilhada para acessar a Pedra da Lua.</div>
